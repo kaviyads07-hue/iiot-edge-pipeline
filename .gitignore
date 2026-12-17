@@ -1,0 +1,3 @@
+venv/
+buffer.db
+__pycache__/
