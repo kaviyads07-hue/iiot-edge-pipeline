@@ -1,6 +1,9 @@
 # Modbus to REST Edge Pipeline (Simulated)
 
-Simulated IIoT edge pipeline: a Modbus TCP slave, an edge agent that polls it every 2 seconds, and a REST receiver. If the receiver fails, the edge agent buffers data in SQLite and backfills it in FIFO order when the receiver recovers. No data loss.
+Simulated IIoT edge pipeline: a Modbus TCP slave, an edge agent that polls it every 2 seconds, and a REST receiver. 
+## Demo video
+https://drive.google.com/file/d/1KIY448vNVHnwEPnk72QVuwovD0JxhaDM/view?usp=sharing
+If the receiver fails, the edge agent buffers data in SQLite and backfills it in FIFO order when the receiver recovers. No data loss.
 
 ## Architecture
 
